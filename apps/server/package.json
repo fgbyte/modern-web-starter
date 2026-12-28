@@ -9,8 +9,8 @@
     "test": "bunx vitest run --config vitest.config.ts"
   },
   "dependencies": {
-    "@hono/zod-openapi": "^1.6.3",
-    "@hono/zod-validator": "^0.9.0",
+    "@hono/zod-openapi": "^1.7.0",
+    "@hono/zod-validator": "^0.9.2",
     "@langchain/core": "^1.2.18",
     "@langchain/openai": "^1.6.2",
     "@modern-web-starter/auth": "workspace:*",
